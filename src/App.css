@@ -1,0 +1,45 @@
+h1{
+  text-align: center;
+}
+.heading{
+  text-align: center;
+}
+.input{
+  width: 250px;
+  height: 30px;
+  border: 2px solid wheat;
+  border-radius: 10px;
+}
+.input:hover{
+  border: 3px solid orange;
+}
+button:hover{
+  background-color: aqua;
+  color: white;
+  font-weight: 700;
+  width: 250px;
+  height: 30px;
+  border: 2px solid wheat;
+  border-radius: 10px;
+}
+button{
+  background-color: wheat;
+  width: 250px;
+  height: 30px;
+  border: 2px solid aqua;
+  border-radius: 10px;
+}
+.display{
+  color: white;
+  text-shadow: 5px 3px 3px  black;
+  text-align: center;
+  font-weight: 800;
+  
+
+}
+
+.style{
+  font-weight: 900;
+  text-shadow: 3px 4px 1px gray;
+  color: black;
+}
